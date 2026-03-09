@@ -1,0 +1,113 @@
+# ============================================================================
+# Template Zensical Site — Configuration
+# ============================================================================
+
+[project]
+
+site_name = "Template Zensical Site"
+site_description = "A multi-purpose Zensical template for blogs, portfolios, project showcases, and knowledge bases."
+site_author = "Your Name"
+site_url = "https://nkofod.github.io/Template-Zensical-Site/"
+copyright = "Copyright &copy; 2026 Template Zensical Site"
+
+# ----------------------------------------------------------------------------
+# Navigation
+# ----------------------------------------------------------------------------
+nav = [
+  { "Home" = [
+    { "Home" = "index.md" },
+  ]},
+  { "Getting Started" = [
+    { "Getting Started" = "getting-started/index.md" },
+    { "Installation" = "getting-started/installation.md" },
+    { "Configuration" = "getting-started/configuration.md" },
+    { "Deployment" = "getting-started/deployment.md" },
+  ]},
+  { "API Reference" = [
+    { "API Reference" = "api-reference/index.md" },
+    { "Endpoints" = "api-reference/endpoints.md" },
+    { "Authentication" = "api-reference/authentication.md" },
+    { "Examples" = "api-reference/examples.md" },
+  ]},
+  { "Visualizations" = [
+    { "Visualizations" = "visualizations/index.md" },
+    { "Plotly.js Examples" = "visualizations/plotly-examples.md" },
+    { "Tabulator.js Examples" = "visualizations/tabulator-examples.md" },
+    { "Data Analysis" = "visualizations/data-analysis.md" },
+  ]},
+  { "Blog" = [
+    { "Blog" = "blog/index.md" },
+    { "Welcome Post" = "blog/posts/welcome-post.md" },
+    { "Getting Started with Zensical" = "blog/posts/getting-started-post.md" },
+    { "Building Interactive Visualizations" = "blog/posts/visualization-post.md" },
+  ]},
+  { "About" = [
+    { "About" = "about/index.md" },
+  ]},
+  { "Customization" = "customization.md" },
+]
+
+# ----------------------------------------------------------------------------
+# Repository
+# ----------------------------------------------------------------------------
+repo_url = "https://github.com/NKofod/Template-Zensical-Site"
+repo_name = "NKofod/Template-Zensical-Site"
+
+# ----------------------------------------------------------------------------
+# Theme
+# ----------------------------------------------------------------------------
+[project.theme]
+language = "en"
+favicon = "assets/favicon-placeholder.png"
+
+features = [
+    "announce.dismiss",
+    "content.action.edit",
+    "content.action.view",
+    "content.code.annotate",
+    "content.code.copy",
+    "content.code.select",
+    "content.footnote.tooltips",
+    "content.tabs.link",
+    "content.tooltips",
+    "navigation.footer",
+    "navigation.indexes",
+    "navigation.instant",
+    "navigation.instant.prefetch",
+    "navigation.path",
+    "navigation.sections",
+    "navigation.top",
+    "navigation.tracking",
+    "search.highlight",
+]
+
+[project.theme.icon]
+logo = "lucide/book-open"
+
+# ----------------------------------------------------------------------------
+# Color palettes — Dark / Light mode toggle
+# ----------------------------------------------------------------------------
+[[project.theme.palette]]
+scheme = "default"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+# ----------------------------------------------------------------------------
+# Social links
+# ----------------------------------------------------------------------------
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/NKofod/Template-Zensical-Site"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/x-twitter"
+link = "https://x.com/"
